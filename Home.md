@@ -14,5 +14,5 @@ The causes caused by carbon footprint
 
 
 Tips to control greenhouse gas
-Plant more trees
-Make use of renewable sources
+1.Plant more trees
+2.Make use of renewable sources
